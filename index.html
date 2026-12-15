@@ -307,7 +307,7 @@ a{text-decoration:none}
 .hero-name .gold{background:linear-gradient(100deg,#C9A84C 0%,#f3dc9a 40%,#C9A84C 55%,#8f7430 80%,#C9A84C 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 7s linear infinite}
 @keyframes shine{to{background-position:-220% 0}}
 .marquee{overflow:hidden;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);padding:1.7rem 0;background:#000}
-.mq-track{display:flex;width:max-content;animation:mq 52s linear infinite}
+.mq-track{display:flex;width:max-content;animation:mq 52s linear infinite;will-change:transform}
 .mq-group{display:flex;align-items:center;gap:2.5rem;padding-right:2.5rem;flex-shrink:0}
 .mq-item{font-size:clamp(1.8rem,4vw,3.4rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.3);white-space:nowrap;text-transform:uppercase}
 .mq-item:nth-child(4n+1){color:rgba(255,255,255,.78);-webkit-text-stroke:0}
@@ -502,7 +502,7 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
 @media(min-width:769px){.uxui-grid>.uxui-card:last-child{grid-column:span 2}}
 /* outlined running words: one layer (stroke under fill) instead of two stacked copies, so no gaps and no inner overlaps */
 @supports (paint-order:stroke fill){
-.mq-item:not(:nth-child(4n+1)){paint-order:stroke fill;color:#000;-webkit-text-stroke:2.6px #6e6a61;letter-spacing:.04em}
+.mq-item:not(:nth-child(4n+1)){paint-order:stroke fill;color:#000;-webkit-text-stroke:3.2px #7a766c;letter-spacing:.04em}
 .mq-item:not(:nth-child(4n+1))::after{content:none!important}
 }
 .mq-item:nth-child(4n+1)::after{content:none!important}
