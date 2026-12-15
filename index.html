@@ -502,6 +502,8 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
 @media(min-width:769px){.uxui-grid>.uxui-card:last-child{grid-column:span 2}}
 /* outlined running words: one layer (stroke under fill) instead of two stacked copies, so no gaps and no inner overlaps */
 @supports (paint-order:stroke fill){
+@font-face{font-family:'MqInter';src:url(mq-inter-800.woff2) format('woff2');font-weight:800;font-style:normal;font-display:swap}
+.mq-item{font-family:'MqInter',-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',Arial,sans-serif}
 .mq-item:not(:nth-child(4n+1)){paint-order:stroke fill;color:#000;-webkit-text-stroke:3.2px #7a766c;letter-spacing:.04em}
 .mq-item:not(:nth-child(4n+1))::after{content:none!important}
 }
