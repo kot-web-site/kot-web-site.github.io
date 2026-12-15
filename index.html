@@ -478,6 +478,13 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
 .uxui-num{opacity:.55}
 .reel{-webkit-touch-callout:none}
 @media(min-width:769px){.uxui-grid>.uxui-card:last-child{grid-column:span 2}}
+/* outlined running words: one layer (stroke under fill) instead of two stacked copies, so no gaps and no inner overlaps */
+@supports (paint-order:stroke fill){
+.mq-item:not(:nth-child(4n+1)){paint-order:stroke fill;color:#000;-webkit-text-stroke:3.5px #6e6a61;letter-spacing:.04em}
+.mq-item:not(:nth-child(4n+1))::after{content:none!important}
+}
+.mq-item:nth-child(4n+1)::after{content:none!important}
+@media(max-width:768px){@supports (paint-order:stroke fill){.mq-item:not(:nth-child(4n+1)){-webkit-text-stroke-width:3px}}}
 </style>
 </head>
 <body>
@@ -879,7 +886,7 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
   <div class="container">
     <div class="section-label" data-ru="UX/⁠UI и веб" data-en="UX/⁠UI & Web">UX/⁠UI и веб</div>
     <h2 class="section-title" data-ru="Интерфейсы и сайты" data-en="Interfaces and Websites">Интерфейсы и сайты</h2>
-    <p class="uxui-intro" data-ru="Создаю интерфейсы и сайты разной сложности: стильные, понятные и удобные для ваших клиентов." data-en="I create interfaces and websites of varying complexity: stylish, clear and easy for your clients to use.">Создаю интерфейсы и сайты разной сложности: стильные, понятные и удобные для ваших клиентов.</p>
+    <p class="uxui-intro" data-ru="Создаю интерфейсы и сайты разной сложности: стильные, понятные и выстроенные так, чтобы посетитель легко делал нужный шаг." data-en="I create interfaces and websites of varying complexity: stylish, clear and built so that visitors take the next step with ease.">Создаю интерфейсы и сайты разной сложности: стильные, понятные и выстроенные так, чтобы посетитель легко делал нужный шаг.</p>
     <div class="uxui-grid">
       <div class="uxui-card">
         <div class="uxui-num">01</div>
