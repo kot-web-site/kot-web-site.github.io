@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kot-web-site.github.io/sitemap.xml

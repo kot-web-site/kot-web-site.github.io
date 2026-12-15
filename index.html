@@ -6,10 +6,32 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="referrer" content="no-referrer">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="robots" content="index, follow, noarchive, noimageindex, max-snippet:-1">
+<meta name="description" content="Николай Харакозов — архитектор и дизайнер. Архитектура, 3D-визуализация интерьеров и зданий, фирменный стиль, интерфейсы и сайты. Портфолио и контакты.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://kot-web-site.github.io/">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Николай Харакозов">
+<meta property="og:title" content="Николай Харакозов — архитектура, 3D-визуализация, бренд и сайты">
+<meta property="og:description" content="От первой линии до готового образа: архитектура, визуализация и бренд. Портфолио и контакты.">
+<meta property="og:url" content="https://kot-web-site.github.io/">
+<meta property="og:image" content="https://kot-web-site.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Николай Харакозов: архитектура, 3D-визуализация, бренд и сайты">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Николай Харакозов — архитектура, 3D-визуализация, бренд и сайты">
+<meta name="twitter:description" content="От первой линии до готового образа: архитектура, визуализация и бренд.">
+<meta name="twitter:image" content="https://kot-web-site.github.io/og.jpg">
 <meta name="author" content="Николай Харакозов">
 <meta name="copyright" content="© 2026 Николай Харакозов. Все права защищены.">
-<title>Николай Харакозов — Творческий человек и AI-специалист</title>
+<title>Николай Харакозов — архитектор и дизайнер: 3D-визуализация, бренд, сайты</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://kot-web-site.github.io/#person","name":"Николай Харакозов","alternateName":["Харакозов Николай Павлович","Nikolai Kharakozov"],"url":"https://kot-web-site.github.io/","image":"https://kot-web-site.github.io/og.jpg","jobTitle":"Архитектор, 3D-визуализатор, дизайнер","email":"mailto:nikolaykharakozov@gmail.com","sameAs":["https://t.me/NikolyaK777"],"knowsAbout":["Архитектура","3D-визуализация","Фирменный стиль","UX/UI-дизайн","Дизайн сайтов","Копирайтинг"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Харьковский национальный университет строительства и архитектуры"},{"@type":"CollegeOrUniversity","name":"Санкт-Петербургский горный университет императрицы Екатерины II"}]},{"@type":"WebSite","@id":"https://kot-web-site.github.io/#site","url":"https://kot-web-site.github.io/","name":"Николай Харакозов — портфолио","inLanguage":["ru","en"],"author":{"@id":"https://kot-web-site.github.io/#person"}}]}</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;hyphens:none;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;word-break:normal;overflow-wrap:normal}
 html{scroll-behavior:smooth;font-size:16px;--fs:1.12}@media(max-width:768px){html{--fs:1.04}}
@@ -485,6 +507,11 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
 }
 .mq-item:nth-child(4n+1)::after{content:none!important}
 @media(max-width:768px){@supports (paint-order:stroke fill){.mq-item:not(:nth-child(4n+1)){-webkit-text-stroke-width:2.4px}}}
+
+/* hero headline: one light sweep on first load (final colour is the same as before) */
+@keyframes heroShine{from{background-position:130% 0}to{background-position:0% 0}}
+.hero-text>.hero-name{background:linear-gradient(100deg,#f4f4f4 0%,#f4f4f4 42%,#f3dc9a 50%,#f4f4f4 58%,#f4f4f4 100%);background-size:260% 100%;background-position:0% 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:fadeUp 1s cubic-bezier(.2,.8,.2,1) .68s both,heroShine 2.4s cubic-bezier(.3,.6,.2,1) 1.4s 1 backwards}
+@media(prefers-reduced-motion:reduce){.hero-text>.hero-name{animation:none;background:none;color:#f4f4f4;-webkit-text-fill-color:#f4f4f4}}
 </style>
 </head>
 <body>
@@ -1370,7 +1397,7 @@ document.querySelectorAll('img[data-ref]').forEach(function(i){
 if(window.matchMedia('(min-width:1025px) and (pointer:fine)').matches){
   const big=new Map();
   document.querySelectorAll('img[data-full]').forEach(function(i){big.set(i.getAttribute('src'),i.getAttribute('data-full'));});
-  document.querySelectorAll('img').forEach(function(i){const f=big.get(i.getAttribute('src'));if(f)i.setAttribute('src',f);});
+  document.querySelectorAll('.g-slide img').forEach(function(i){const f=big.get(i.getAttribute('src'));if(f)i.setAttribute('src',f);});
 }
 const page=new Component({}),ev=page.renderVals(),root=document.getElementById('dcroot');
 ev.rootRef(root);
