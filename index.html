@@ -480,11 +480,11 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
 @media(min-width:769px){.uxui-grid>.uxui-card:last-child{grid-column:span 2}}
 /* outlined running words: one layer (stroke under fill) instead of two stacked copies, so no gaps and no inner overlaps */
 @supports (paint-order:stroke fill){
-.mq-item:not(:nth-child(4n+1)){paint-order:stroke fill;color:#000;-webkit-text-stroke:3.5px #6e6a61;letter-spacing:.04em}
+.mq-item:not(:nth-child(4n+1)){paint-order:stroke fill;color:#000;-webkit-text-stroke:2.6px #6e6a61;letter-spacing:.04em}
 .mq-item:not(:nth-child(4n+1))::after{content:none!important}
 }
 .mq-item:nth-child(4n+1)::after{content:none!important}
-@media(max-width:768px){@supports (paint-order:stroke fill){.mq-item:not(:nth-child(4n+1)){-webkit-text-stroke-width:3px}}}
+@media(max-width:768px){@supports (paint-order:stroke fill){.mq-item:not(:nth-child(4n+1)){-webkit-text-stroke-width:2.4px}}}
 </style>
 </head>
 <body>
