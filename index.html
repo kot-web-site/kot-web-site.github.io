@@ -538,6 +538,7 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
 @keyframes faqIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media(max-width:1024px){.faq-wrap{grid-template-columns:minmax(0,1fr);gap:2rem}.faq-a{padding-right:0}}
 @media(prefers-reduced-motion:reduce){.faq-item[open]>.faq-a{animation:none}.faq-q::after,.faq-item::before{transition:none}}
+#mailfb{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%);z-index:9002;width:min(92vw,26rem);box-sizing:border-box;padding:1.1rem 1.2rem 1.15rem;border-radius:18px;background:rgba(14,14,14,.96);backdrop-filter:blur(18px);border:1px solid rgba(201,168,76,.38);box-shadow:0 18px 60px rgba(0,0,0,.6);color:rgba(255,255,255,.86);font-size:calc(.9rem * var(--fs));line-height:1.5}#mailfb[hidden]{display:none}#mailfb p{margin:0 2rem .55rem 0}#mailfb strong{display:block;margin:0 0 .9rem;color:#fff;font-weight:600;font-size:calc(.98rem * var(--fs));overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}#mailfb .mfb-row{display:flex;flex-wrap:wrap;gap:.6rem}#mailfb button,#mailfb a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 1.2rem;border-radius:980px;font:inherit;font-size:calc(.82rem * var(--fs));font-weight:600;text-decoration:none;cursor:pointer;box-sizing:border-box}#mailfb .mfb-copy{background:rgba(201,168,76,.14);border:1px solid rgba(201,168,76,.5);color:#C9A84C}#mailfb .mfb-gm{background:transparent;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.86)}#mailfb .mfb-x{position:absolute;top:.35rem;right:.35rem;width:44px;min-height:44px;padding:0;border:0;background:transparent;color:rgba(255,255,255,.7);font-size:1.5rem;line-height:1}#mailfb button:focus-visible,#mailfb a:focus-visible{outline:2px solid #C9A84C;outline-offset:2px}@media(max-width:1100px){#mailfb{bottom:calc(1.25rem + 46px + .9rem)}}@media print{#mailfb{display:none!important}}
 </style>
 </head>
 <body>
@@ -1540,6 +1541,23 @@ ym(YM_ID,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor
 document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",g="";
 if(h.indexOf("https://t.me/")===0)g="telegram";else if(h.indexOf("tel:")===0)g="phone";else if(h.indexOf("mailto:")===0)g="email";else if(h.indexOf("https://teletype.in/")===0)g="article";
 if(g)ym(YM_ID,"reachGoal",g)},true);
+})();
+</script>
+<div id="mailfb" role="status" hidden><button type="button" class="mfb-x" aria-label="Закрыть">×</button><p data-fb-ru="Почтовая программа не открылась. Напишите на адрес:" data-fb-en="Your mail app did not open. Write to:">Почтовая программа не открылась. Напишите на адрес:</p><strong>nikolaykharakozov@gmail.com</strong><div class="mfb-row"><button type="button" class="mfb-copy" data-fb-ru="Скопировать адрес" data-fb-en="Copy address">Скопировать адрес</button><a class="mfb-gm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nikolaykharakozov@gmail.com" target="_blank" rel="noopener" data-fb-ru="Открыть Gmail" data-fb-en="Open Gmail">Открыть Gmail</a></div></div>
+<script>
+/* Почта: если mailto: ничего не открыл (нет почтовой программы), показать адрес, копирование и Gmail */
+(function(){var A='nikolaykharakozov@gmail.com',box=document.getElementById('mailfb');if(!box)return;var timer=0,tcopy=0;
+var cp=box.querySelector('.mfb-copy'),x=box.querySelector('.mfb-x');
+function L(){return document.documentElement.lang==='en'?'en':'ru'}
+function fill(){box.querySelectorAll('[data-fb-ru]').forEach(function(e){e.textContent=e.getAttribute('data-fb-'+L())});x.setAttribute('aria-label',L()==='en'?'Close':'Закрыть')}
+function hide(){box.hidden=true}
+function stop(){clearTimeout(timer)}
+window.addEventListener('blur',stop);window.addEventListener('pagehide',stop);document.addEventListener('visibilitychange',function(){if(document.hidden)stop()});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="mailto:"]');if(!a)return;stop();
+timer=setTimeout(function(){if(document.hidden||!document.hasFocus())return;fill();box.hidden=false;try{cp.focus({preventScroll:true})}catch(e){}},1400)});
+x.addEventListener('click',hide);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)hide()});
+function done(ok){clearTimeout(tcopy);cp.textContent=ok?(L()==='en'?'Copied':'Скопировано'):(L()==='en'?'Copy failed — type it in':'Не вышло — введите вручную');tcopy=setTimeout(fill,2200)}
+cp.addEventListener('click',function(){try{navigator.clipboard.writeText(A).then(function(){done(true)},function(){done(false)})}catch(e){done(false)}});
 })();
 </script>
 </body></html>
