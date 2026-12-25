@@ -441,7 +441,10 @@ body.framed>*:not(#frame-guard){display:none!important}
 .cw-more{margin-top:1rem;padding:.6rem 1.3rem;font-size:calc(.72rem * var(--fs))}
 .cw-showcase>.cw-all-wrap{grid-column:1/-1}
 .lb-cap{font-variant-numeric:tabular-nums;color:rgba(255,255,255,.7)}
+@media(max-width:768px) and (orientation:portrait){.lb-prev,.lb-next{top:auto;bottom:max(1.5rem,env(safe-area-inset-bottom));transform:none;width:60px;height:48px}.lb-prev{left:calc(50% - 68px)}.lb-next{right:calc(50% - 68px)}.lb-content{margin:64px 0 76px;max-height:none}.lb-content img{max-width:94vw;max-height:calc(100vh - 184px);max-height:calc(100dvh - 184px)}}
 #gdigital .g-track::after{content:none}
+.gallery.fit .g-track::after{content:none}
+.gallery.fit .g-slide{flex:0 0 var(--w)}
 @media(max-width:1024px){.gallery{--h:210px}}
 @media(min-width:769px){#gdigital{--h:130px}}
 @media(max-width:768px){.album-nav{top:52px;margin-left:-1.25rem;margin-right:-1.25rem;padding-left:1.25rem;padding-right:1.25rem}.gallery{--h:135px}.gallery .g-track{gap:7px}.gallery .g-slide{border-radius:9px}}
@@ -752,6 +755,7 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
     <h2 class="section-title" data-ru="Избранные работы" data-en="Selected Works">Избранные работы</h2>
     <div class="album-nav" id="album-nav">
       <button data-count="19" class="album-btn active" data-act="showAlbum('a3d')" data-ru="3D-⁠визуализация" data-en="3D Visualisation">3D-⁠визуализация</button>
+      <button data-count="12" class="album-btn" data-act="showAlbum('asites')" data-ru="Сайты" data-en="Websites">Сайты</button>
       <button data-count="11" class="album-btn" data-act="showAlbum('aarch')" data-ru="Архитектура" data-en="Architecture">Архитектура</button>
       <button data-count="10" class="album-btn" data-act="showAlbum('aart')" data-ru="Творчество на бумаге" data-en="Works on Paper">Творчество на бумаге</button>
       <button data-count="4" class="album-btn" data-act="showAlbum('adigital')" data-ru="Цифровое искусство" data-en="Digital Art">Цифровое искусство</button>
@@ -763,27 +767,48 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
       
     <div class="gallery" id="g3d" data-total="19">
       <div class="g-track" data-act="openLb('g3d')">
-        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — прихожая" style="--r:0.796;--i:0"><img src="img/78b328431409.webp" data-full="img/00706c3de5be.jpg" alt="Интерьер — прихожая" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — кухня" style="--r:0.800;--i:1"><img src="img/1c01e632e090.webp" data-full="img/76a68b21ba44.jpg" alt="Интерьер — кухня" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — кухня, деталь" style="--r:0.800;--i:2"><img src="img/68b9b2697ab9.webp" data-full="img/7e3f9b2abc84.jpg" alt="Интерьер — кухня, деталь" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — рабочее место у окна" style="--r:1.500;--i:3"><img data-ref="5" data-full="img/3a2192b87eb1.jpg" alt="Интерьер — рабочее место у окна" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — спальня" style="--r:1.500;--i:4"><img data-ref="10" data-full="img/baf6c8498b52.jpg" alt="Интерьер — спальня" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — ванная комната" style="--r:1.333;--i:5"><img data-ref="8" data-full="img/cf47ca4bb4d2.jpg" alt="Интерьер — ванная комната" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — умывальник и зеркало" style="--r:0.800;--i:6"><img src="img/7c13d46ab8a0.webp" data-full="img/5f366d66ec65.jpg" alt="Интерьер — умывальник и зеркало" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Городской вечер" style="--r:1.147;--i:7"><img data-ref="2" data-full="img/ec008e52d7b4.jpg" alt="Городской вечер" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Cybertruck — вид спереди" style="--r:1.779;--i:8"><img data-ref="7" data-full="img/a8d9caea180e.jpg" alt="Cybertruck — вид спереди" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Cybertruck — вид сверху" style="--r:1.779;--i:9"><img src="img/4232b4fabe63.webp" data-full="img/5945849f3ccc.jpg" alt="Cybertruck — вид сверху" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Cybertruck — вид сзади" style="--r:1.779;--i:10"><img src="img/7bbea51f70a1.webp" data-full="img/1f6f79acd992.jpg" alt="Cybertruck — вид сзади" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид спереди" style="--r:1.600;--i:11"><img data-ref="3" data-full="img/efd9a6521b97.jpg" alt="Мотоцикл — вид спереди" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид сверху" style="--r:1.600;--i:12"><img src="img/d52795fd1177.webp" data-full="img/16e4067ba6e5.jpg" alt="Мотоцикл — вид сверху" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид сзади" style="--r:1.600;--i:13"><img src="img/5a9b4c34c658.webp" data-full="img/d4a6bf50162e.jpg" alt="Мотоцикл — вид сзади" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид сбоку" style="--r:1.600;--i:14"><img src="img/a64879a18278.webp" data-full="img/21a4d30296f6.jpg" alt="Мотоцикл — вид сбоку" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — на подземной парковке" style="--r:1.600;--i:15"><img src="img/9a6e9181d1f5.webp" data-full="img/ba9e1ca2b51d.jpg" alt="Мотоцикл — на подземной парковке" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Ювелирная визуализация — кольцо, ракурс 1" style="--r:1.000;--i:16"><img data-ref="4" data-full="img/bdf4c2528283.jpg" alt="Ювелирная визуализация — кольцо, ракурс 1" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Ювелирная визуализация — кольцо, ракурс 2" style="--r:1.000;--i:17"><img src="img/c26fccb565d3.webp" data-full="img/ad14b02a3d6f.jpg" alt="Ювелирная визуализация — кольцо, ракурс 2" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Ювелирная визуализация — кольцо, ракурс 3" style="--r:1.000;--i:18"><img data-ref="9" data-full="img/6411f63578fb.jpg" alt="Ювелирная визуализация — кольцо, ракурс 3" loading="lazy" decoding="async"></div></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — прихожая" style="--r:0.796;--i:0"><img src="img/78b328431409.webp" data-full="img/00706c3de5be.jpg" alt="Интерьер — прихожая" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — кухня" style="--r:0.800;--i:1"><img src="img/1c01e632e090.webp" data-full="img/76a68b21ba44.jpg" alt="Интерьер — кухня" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — кухня, деталь" style="--r:0.800;--i:2"><img src="img/68b9b2697ab9.webp" data-full="img/7e3f9b2abc84.jpg" alt="Интерьер — кухня, деталь" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — рабочее место у окна" style="--r:1.500;--i:3"><img data-ref="5" data-full="img/3a2192b87eb1.jpg" alt="Интерьер — рабочее место у окна" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — спальня" style="--r:1.500;--i:4"><img data-ref="10" data-full="img/baf6c8498b52.jpg" alt="Интерьер — спальня" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — ванная комната" style="--r:1.333;--i:5"><img data-ref="8" data-full="img/cf47ca4bb4d2.jpg" alt="Интерьер — ванная комната" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Интерьер — умывальник и зеркало" style="--r:0.800;--i:6"><img src="img/7c13d46ab8a0.webp" data-full="img/5f366d66ec65.jpg" alt="Интерьер — умывальник и зеркало" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Городской вечер" style="--r:1.147;--i:7"><img data-ref="2" data-full="img/ec008e52d7b4.jpg" alt="Городской вечер" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Cybertruck — вид спереди" style="--r:1.779;--i:8"><img data-ref="7" data-full="img/a8d9caea180e.jpg" alt="Cybertruck — вид спереди" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Cybertruck — вид сверху" style="--r:1.779;--i:9"><img src="img/4232b4fabe63.webp" data-full="img/5945849f3ccc.jpg" alt="Cybertruck — вид сверху" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Cybertruck — вид сзади" style="--r:1.779;--i:10"><img src="img/7bbea51f70a1.webp" data-full="img/1f6f79acd992.jpg" alt="Cybertruck — вид сзади" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид спереди" style="--r:1.600;--i:11"><img data-ref="3" data-full="img/efd9a6521b97.jpg" alt="Мотоцикл — вид спереди" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид сверху" style="--r:1.600;--i:12"><img src="img/d52795fd1177.webp" data-full="img/16e4067ba6e5.jpg" alt="Мотоцикл — вид сверху" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид сзади" style="--r:1.600;--i:13"><img src="img/5a9b4c34c658.webp" data-full="img/d4a6bf50162e.jpg" alt="Мотоцикл — вид сзади" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — вид сбоку" style="--r:1.600;--i:14"><img src="img/a64879a18278.webp" data-full="img/21a4d30296f6.jpg" alt="Мотоцикл — вид сбоку" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Мотоцикл — на подземной парковке" style="--r:1.600;--i:15"><img src="img/9a6e9181d1f5.webp" data-full="img/ba9e1ca2b51d.jpg" alt="Мотоцикл — на подземной парковке" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Ювелирная визуализация — кольцо, ракурс 1" style="--r:1.000;--i:16"><img data-ref="4" data-full="img/bdf4c2528283.jpg" alt="Ювелирная визуализация — кольцо, ракурс 1" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Ювелирная визуализация — кольцо, ракурс 2" style="--r:1.000;--i:17"><img src="img/c26fccb565d3.webp" data-full="img/ad14b02a3d6f.jpg" alt="Ювелирная визуализация — кольцо, ракурс 2" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Ювелирная визуализация — кольцо, ракурс 3" style="--r:1.000;--i:18"><img data-ref="9" data-full="img/6411f63578fb.jpg" alt="Ювелирная визуализация — кольцо, ракурс 3" loading="lazy" decoding="sync"></div></div>
       
         <button class="g-more" data-act="toggleAll('g3d')" data-ru="Показать все работы (19)" data-en="Show all works (19)">Показать все работы (19)</button>
+    </div>
+    </div>
+    <div class="album-panel" id="asites">
+      <p class="album-desc" data-ru="Концепты сайтов для автосервиса, студии красоты и гостевого дома: главный экран, цены, онлайн-⁠запись и версия для телефона. Компании вымышленные." data-en="Website concepts for a car service, a beauty studio and a guest house: home screen, prices, online booking and phone version. The companies are fictional.">Концепты сайтов для автосервиса, студии красоты и гостевого дома: главный экран, цены, онлайн-⁠запись и версия для телефона. Компании вымышленные.</p>
+      
+    <div class="gallery" id="gsites" data-total="12">
+      <div class="g-track" data-act="openLb('gsites')">
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта автосервиса — главный экран" style="--r:1.600;--i:0"><img src="img/eab76e215f98.webp" data-full="img/28ff7859c59c.jpg" alt="Концепт сайта автосервиса — главный экран" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта студии красоты — главный экран" style="--r:1.600;--i:1"><img src="img/91768ceaa97c.webp" data-full="img/8b76b260c28a.jpg" alt="Концепт сайта студии красоты — главный экран" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта гостевого дома — главный экран" style="--r:1.600;--i:2"><img src="img/8caebdab2b50.webp" data-full="img/4cb2ce1211db.jpg" alt="Концепт сайта гостевого дома — главный экран" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта автосервиса — версия для телефона" style="--r:1.667;--i:3"><img src="img/e289afedeb91.webp" data-full="img/ca1a1c0b5dbb.jpg" alt="Концепт сайта автосервиса — версия для телефона" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта студии красоты — версия для телефона" style="--r:1.667;--i:4"><img src="img/ea32bb17ac9f.webp" data-full="img/df7ba1f72331.jpg" alt="Концепт сайта студии красоты — версия для телефона" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта гостевого дома — версия для телефона" style="--r:1.667;--i:5"><img src="img/c1388e58df89.webp" data-full="img/9ec110106dcb.jpg" alt="Концепт сайта гостевого дома — версия для телефона" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта автосервиса — цены на работы" style="--r:1.667;--i:6"><img src="img/dbcaa5daf258.webp" data-full="img/3a8222d0b71c.jpg" alt="Концепт сайта автосервиса — цены на работы" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта автосервиса — запись на ремонт" style="--r:1.667;--i:7"><img src="img/694e732da9fb.webp" data-full="img/f459f82af40a.jpg" alt="Концепт сайта автосервиса — запись на ремонт" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта студии красоты — цены" style="--r:1.667;--i:8"><img src="img/364353df0e00.webp" data-full="img/23b267d6ae3e.jpg" alt="Концепт сайта студии красоты — цены" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта студии красоты — онлайн-запись" style="--r:1.667;--i:9"><img src="img/04f6c03e1d26.webp" data-full="img/aa598a8eb934.jpg" alt="Концепт сайта студии красоты — онлайн-запись" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта гостевого дома — номера" style="--r:1.667;--i:10"><img src="img/3ed546cf2767.webp" data-full="img/862d80f07a0d.jpg" alt="Концепт сайта гостевого дома — номера" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт сайта гостевого дома — заявка на бронь" style="--r:1.667;--i:11"><img src="img/5ed93e37db5e.webp" data-full="img/6831a78aa2f3.jpg" alt="Концепт сайта гостевого дома — заявка на бронь" loading="lazy" decoding="sync"></div>
+      </div>
+        <button class="g-more" data-act="toggleAll('gsites')" data-ru="Показать все работы (12)" data-en="Show all works (12)">Показать все работы (12)</button>
     </div>
     </div>
     <div class="album-panel" id="aarch">
@@ -791,17 +816,17 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
       
     <div class="gallery" id="garch" data-total="11">
       <div class="g-track" data-act="openLb('garch')">
-        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 1" style="--r:0.707;--i:0"><img src="img/1e2b0bcef5b2.webp" data-full="img/1256d6a723d5.jpg" alt="Дипломный проект — лист 1" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 2" style="--r:0.706;--i:1"><img src="img/27adfe1433fb.webp" data-full="img/c63efcb4b0ef.jpg" alt="Дипломный проект — лист 2" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 3" style="--r:0.707;--i:2"><img src="img/8f43e8b9da09.webp" data-full="img/afb47141b7d8.jpg" alt="Дипломный проект — лист 3" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 4" style="--r:0.707;--i:3"><img src="img/85cbc600ebb4.webp" data-full="img/5992647a8c95.jpg" alt="Дипломный проект — лист 4" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт — перспектива" style="--r:4.787;--i:4"><img src="img/f8b20fb42c8a.webp" data-full="img/8c9468a72d5c.jpg" alt="Концепт — перспектива" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт — фасад" style="--r:1.621;--i:5"><img data-ref="6" data-full="img/2f3db4d5c319.png" alt="Концепт — фасад" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт — план" style="--r:1.676;--i:6"><img src="img/306941c1d026.webp" data-full="img/c2722dfd13ee.png" alt="Концепт — план" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Проект NG" style="--r:1.968;--i:7"><img src="img/34b2e619c27f.webp" data-full="img/0ed025e2b57f.jpg" alt="Проект NG" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Проект NP" style="--r:2.777;--i:8"><img src="img/d802100590cd.webp" data-full="img/9d9d075b6326.jpg" alt="Проект NP" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Проект VM" style="--r:2.328;--i:9"><img src="img/eb6c6195ff7c.webp" data-full="img/b158facc4da3.jpg" alt="Проект VM" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Универсальное общественное пространство" style="--r:4.000;--i:10"><img src="img/ebe2b39eedcd.webp" data-full="img/51b4645c2197.jpg" alt="Универсальное общественное пространство" loading="lazy" decoding="async"></div></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 1" style="--r:0.707;--i:0"><img src="img/1e2b0bcef5b2.webp" data-full="img/1256d6a723d5.jpg" alt="Дипломный проект — лист 1" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 2" style="--r:0.706;--i:1"><img src="img/27adfe1433fb.webp" data-full="img/c63efcb4b0ef.jpg" alt="Дипломный проект — лист 2" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 3" style="--r:0.707;--i:2"><img src="img/8f43e8b9da09.webp" data-full="img/afb47141b7d8.jpg" alt="Дипломный проект — лист 3" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Дипломный проект — лист 4" style="--r:0.707;--i:3"><img src="img/85cbc600ebb4.webp" data-full="img/5992647a8c95.jpg" alt="Дипломный проект — лист 4" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт — перспектива" style="--r:4.787;--i:4"><img src="img/f8b20fb42c8a.webp" data-full="img/8c9468a72d5c.jpg" alt="Концепт — перспектива" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт — фасад" style="--r:1.621;--i:5"><img data-ref="6" data-full="img/2f3db4d5c319.png" alt="Концепт — фасад" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Концепт — план" style="--r:1.676;--i:6"><img src="img/306941c1d026.webp" data-full="img/c2722dfd13ee.png" alt="Концепт — план" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Проект NG" style="--r:1.968;--i:7"><img src="img/34b2e619c27f.webp" data-full="img/0ed025e2b57f.jpg" alt="Проект NG" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Проект NP" style="--r:2.777;--i:8"><img src="img/d802100590cd.webp" data-full="img/9d9d075b6326.jpg" alt="Проект NP" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Проект VM" style="--r:2.328;--i:9"><img src="img/eb6c6195ff7c.webp" data-full="img/b158facc4da3.jpg" alt="Проект VM" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Универсальное общественное пространство" style="--r:4.000;--i:10"><img src="img/ebe2b39eedcd.webp" data-full="img/51b4645c2197.jpg" alt="Универсальное общественное пространство" loading="lazy" decoding="sync"></div></div>
       
         <button class="g-more" data-act="toggleAll('garch')" data-ru="Показать все работы (11)" data-en="Show all works (11)">Показать все работы (11)</button>
     </div>
@@ -811,16 +836,16 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
       
     <div class="gallery" id="gart" data-total="10">
       <div class="g-track" data-act="openLb('gart')">
-        <div class="g-slide" role="button" tabindex="0" aria-label="Натюрморт" style="--r:0.760;--i:0"><img src="img/37953e14c78b.webp" data-full="img/51a0358772ed.jpg" alt="Натюрморт" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Портрет" style="--r:0.682;--i:1"><img src="img/083a9db41746.webp" data-full="img/a5b680008987.jpg" alt="Портрет" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Пейзаж" style="--r:0.822;--i:2"><img data-ref="20" data-full="img/68137f2b9402.jpg" alt="Пейзаж" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Этюд" style="--r:0.306;--i:3"><img src="img/759fc3077928.webp" data-full="img/3a52f9883a5f.jpg" alt="Этюд" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Акварель" style="--r:0.971;--i:4"><img src="img/e9a55a9f5f9f.jpg" alt="Акварель" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графика" style="--r:0.991;--i:5"><img src="img/83b959b1725c.jpg" alt="Графика" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Эскиз" style="--r:1.016;--i:6"><img src="img/8a61774b832d.jpg" alt="Эскиз" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Акрил" style="--r:0.738;--i:7"><img src="img/d7e10dfc4155.jpg" alt="Акрил" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Учебная работа" style="--r:1.384;--i:8"><img data-ref="12" data-full="img/4d703ec912d6.jpg" alt="Учебная работа" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Живопись" style="--r:1.458;--i:9"><img src="img/ad6d1e026ce4.webp" data-full="img/aae6582c6759.jpg" alt="Живопись" loading="lazy" decoding="async"></div></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Натюрморт" style="--r:0.760;--i:0"><img src="img/37953e14c78b.webp" data-full="img/51a0358772ed.jpg" alt="Натюрморт" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Портрет" style="--r:0.682;--i:1"><img src="img/083a9db41746.webp" data-full="img/a5b680008987.jpg" alt="Портрет" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Пейзаж" style="--r:0.822;--i:2"><img data-ref="20" data-full="img/68137f2b9402.jpg" alt="Пейзаж" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Этюд" style="--r:0.306;--i:3"><img src="img/759fc3077928.webp" data-full="img/3a52f9883a5f.jpg" alt="Этюд" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Акварель" style="--r:0.971;--i:4"><img src="img/e9a55a9f5f9f.jpg" alt="Акварель" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графика" style="--r:0.991;--i:5"><img src="img/83b959b1725c.jpg" alt="Графика" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Эскиз" style="--r:1.016;--i:6"><img src="img/8a61774b832d.jpg" alt="Эскиз" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Акрил" style="--r:0.738;--i:7"><img src="img/d7e10dfc4155.jpg" alt="Акрил" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Учебная работа" style="--r:1.384;--i:8"><img data-ref="12" data-full="img/4d703ec912d6.jpg" alt="Учебная работа" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Живопись" style="--r:1.458;--i:9"><img src="img/ad6d1e026ce4.webp" data-full="img/aae6582c6759.jpg" alt="Живопись" loading="lazy" decoding="sync"></div></div>
       
         <button class="g-more" data-act="toggleAll('gart')" data-ru="Показать все работы (10)" data-en="Show all works (10)">Показать все работы (10)</button>
     </div>
@@ -830,10 +855,10 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
       
     <div class="gallery" id="gdigital" data-total="4">
       <div class="g-track" data-act="openLb('gdigital')">
-        <div class="g-slide" role="button" tabindex="0" aria-label="NFT Fox" style="--r:1.000;--i:0"><img data-ref="16" data-full="img/acc63db3b2ca.jpg" alt="NFT Fox" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Night City" style="--r:1.794;--i:1"><img src="img/d18bf470a7c9.webp" data-full="img/cc83490a8533.jpg" alt="Night City" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Red Bull" style="--r:0.949;--i:2"><img data-ref="13" data-full="img/a519b7810584.jpg" alt="Red Bull" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Рогатый" style="--r:0.916;--i:3"><img data-ref="19" data-full="img/21217043f1e3.jpg" alt="Рогатый" loading="lazy" decoding="async"></div></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="NFT Fox" style="--r:1.000;--i:0"><img data-ref="16" data-full="img/acc63db3b2ca.jpg" alt="NFT Fox" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Night City" style="--r:1.794;--i:1"><img src="img/d18bf470a7c9.webp" data-full="img/cc83490a8533.jpg" alt="Night City" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Red Bull" style="--r:0.949;--i:2"><img data-ref="13" data-full="img/a519b7810584.jpg" alt="Red Bull" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Рогатый" style="--r:0.916;--i:3"><img data-ref="19" data-full="img/21217043f1e3.jpg" alt="Рогатый" loading="lazy" decoding="sync"></div></div>
       
         
     </div>
@@ -843,37 +868,37 @@ html[lang="en"] .mq-item::after{content:attr(data-en)}
       
     <div class="gallery" id="ggraf" data-total="31">
       <div class="g-track" data-act="openLb('ggraf')">
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 1" style="--r:1.000;--i:0"><img src="img/05cbddf34b6c.webp" data-full="img/166d70263055.jpg" alt="Графический дизайн 1" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 2" style="--r:1.000;--i:1"><img src="img/76b701829d4c.webp" data-full="img/5d658e89dac9.jpg" alt="Графический дизайн 2" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 3" style="--r:1.000;--i:2"><img src="img/5869f676970e.webp" data-full="img/d466cde42079.jpg" alt="Графический дизайн 3" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 4" style="--r:1.000;--i:3"><img data-ref="11" data-full="img/746a4a687221.jpg" alt="Графический дизайн 4" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 5" style="--r:1.000;--i:4"><img data-ref="18" data-full="img/f1e038ef7fdd.jpg" alt="Графический дизайн 5" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 6" style="--r:1.000;--i:5"><img src="img/12eaa6f9f4a5.webp" data-full="img/713965bd7c45.jpg" alt="Графический дизайн 6" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 7" style="--r:1.000;--i:6"><img src="img/85224c2316bf.webp" data-full="img/c8ab0ad7a394.jpg" alt="Графический дизайн 7" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 8" style="--r:1.000;--i:7"><img src="img/76d9cb4425f4.webp" data-full="img/fb740dd2ab0c.jpg" alt="Графический дизайн 8" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 9" style="--r:1.000;--i:8"><img data-ref="15" data-full="img/fd82e368f288.jpg" alt="Графический дизайн 9" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 10" style="--r:1.000;--i:9"><img src="img/b36bbcabdbc3.webp" data-full="img/d3380b4fd546.jpg" alt="Графический дизайн 10" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 11" style="--r:1.000;--i:10"><img src="img/ef9b2d95f557.webp" data-full="img/ca8ad67dacce.jpg" alt="Графический дизайн 11" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 12" style="--r:1.000;--i:11"><img data-ref="17" data-full="img/a7c9f01141c3.jpg" alt="Графический дизайн 12" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 13" style="--r:1.000;--i:11"><img src="img/4b3e94792f59.webp" data-full="img/e19c0706f4bf.jpg" alt="Графический дизайн 13" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 14" style="--r:1.000;--i:11"><img src="img/7ff03fb07fda.webp" data-full="img/2caf92b66e83.jpg" alt="Графический дизайн 14" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 15" style="--r:1.000;--i:11"><img src="img/f0cbfa39b22a.webp" data-full="img/8e2feef4d3e0.jpg" alt="Графический дизайн 15" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 16" style="--r:1.000;--i:11"><img src="img/3963a0eea09d.webp" data-full="img/73836be2ac97.jpg" alt="Графический дизайн 16" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 17" style="--r:1.000;--i:11"><img src="img/3870cd3be2bc.webp" data-full="img/5f1498e27aa7.jpg" alt="Графический дизайн 17" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 18" style="--r:1.000;--i:11"><img src="img/1bd3ff44a4ed.webp" data-full="img/dea09a47cdfd.jpg" alt="Графический дизайн 18" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 19" style="--r:1.500;--i:11"><img src="img/f013298631d1.webp" data-full="img/6ece9dc6c0a1.jpg" alt="Графический дизайн 19" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 20" style="--r:1.143;--i:11"><img data-ref="14" data-full="img/10602d51d8ba.jpg" alt="Графический дизайн 20" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 21" style="--r:2.985;--i:11"><img src="img/86d11605f3cc.webp" data-full="img/864de2a262bd.jpg" alt="Графический дизайн 21" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 22" style="--r:0.467;--i:11"><img src="img/b11eaeea2f00.webp" data-full="img/7dcc5165e336.jpg" alt="Графический дизайн 22" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 23" style="--r:1.779;--i:11"><img src="img/0f7b7f193a0a.webp" data-full="img/2de88335b0a7.jpg" alt="Графический дизайн 23" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 24" style="--r:0.800;--i:11"><img src="img/efce2aa61275.webp" data-full="img/0b63fd5ed4d0.jpg" alt="Графический дизайн 24" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 25" style="--r:0.800;--i:11"><img src="img/a2d6dd8fce5a.webp" data-full="img/3088bf9c2803.jpg" alt="Графический дизайн 25" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 26" style="--r:1.000;--i:11"><img src="img/761c603bba8c.webp" data-full="img/3ae2181dbeb7.jpg" alt="Графический дизайн 26" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 27" style="--r:1.000;--i:11"><img src="img/1d6263cab5d3.webp" data-full="img/2571f7c16767.jpg" alt="Графический дизайн 27" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 28" style="--r:1.000;--i:11"><img src="img/33f1f1a2e078.webp" data-full="img/a4b8673edba8.jpg" alt="Графический дизайн 28" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 29" style="--r:1.000;--i:11"><img src="img/5d86ac42e007.webp" data-full="img/9906eb1bedbb.jpg" alt="Графический дизайн 29" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 30" style="--r:1.000;--i:11"><img src="img/895dc2a29a9b.webp" data-full="img/12b68b19b8ba.jpg" alt="Графический дизайн 30" loading="lazy" decoding="async"></div>
-        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 31" style="--r:1.000;--i:11"><img src="img/eb4342e4bf79.webp" data-full="img/9362b5244abf.jpg" alt="Графический дизайн 31" loading="lazy" decoding="async"></div></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 1" style="--r:1.000;--i:0"><img src="img/05cbddf34b6c.webp" data-full="img/166d70263055.jpg" alt="Графический дизайн 1" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 2" style="--r:1.000;--i:1"><img src="img/76b701829d4c.webp" data-full="img/5d658e89dac9.jpg" alt="Графический дизайн 2" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 3" style="--r:1.000;--i:2"><img src="img/5869f676970e.webp" data-full="img/d466cde42079.jpg" alt="Графический дизайн 3" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 4" style="--r:1.000;--i:3"><img data-ref="11" data-full="img/746a4a687221.jpg" alt="Графический дизайн 4" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 5" style="--r:1.000;--i:4"><img data-ref="18" data-full="img/f1e038ef7fdd.jpg" alt="Графический дизайн 5" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 6" style="--r:1.000;--i:5"><img src="img/12eaa6f9f4a5.webp" data-full="img/713965bd7c45.jpg" alt="Графический дизайн 6" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 7" style="--r:1.000;--i:6"><img src="img/85224c2316bf.webp" data-full="img/c8ab0ad7a394.jpg" alt="Графический дизайн 7" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 8" style="--r:1.000;--i:7"><img src="img/76d9cb4425f4.webp" data-full="img/fb740dd2ab0c.jpg" alt="Графический дизайн 8" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 9" style="--r:1.000;--i:8"><img data-ref="15" data-full="img/fd82e368f288.jpg" alt="Графический дизайн 9" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 10" style="--r:1.000;--i:9"><img src="img/b36bbcabdbc3.webp" data-full="img/d3380b4fd546.jpg" alt="Графический дизайн 10" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 11" style="--r:1.000;--i:10"><img src="img/ef9b2d95f557.webp" data-full="img/ca8ad67dacce.jpg" alt="Графический дизайн 11" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 12" style="--r:1.000;--i:11"><img data-ref="17" data-full="img/a7c9f01141c3.jpg" alt="Графический дизайн 12" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 13" style="--r:1.000;--i:11"><img src="img/4b3e94792f59.webp" data-full="img/e19c0706f4bf.jpg" alt="Графический дизайн 13" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 14" style="--r:1.000;--i:11"><img src="img/7ff03fb07fda.webp" data-full="img/2caf92b66e83.jpg" alt="Графический дизайн 14" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 15" style="--r:1.000;--i:11"><img src="img/f0cbfa39b22a.webp" data-full="img/8e2feef4d3e0.jpg" alt="Графический дизайн 15" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 16" style="--r:1.000;--i:11"><img src="img/3963a0eea09d.webp" data-full="img/73836be2ac97.jpg" alt="Графический дизайн 16" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 17" style="--r:1.000;--i:11"><img src="img/3870cd3be2bc.webp" data-full="img/5f1498e27aa7.jpg" alt="Графический дизайн 17" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 18" style="--r:1.000;--i:11"><img src="img/1bd3ff44a4ed.webp" data-full="img/dea09a47cdfd.jpg" alt="Графический дизайн 18" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 19" style="--r:1.500;--i:11"><img src="img/f013298631d1.webp" data-full="img/6ece9dc6c0a1.jpg" alt="Графический дизайн 19" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 20" style="--r:1.143;--i:11"><img data-ref="14" data-full="img/10602d51d8ba.jpg" alt="Графический дизайн 20" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 21" style="--r:2.985;--i:11"><img src="img/86d11605f3cc.webp" data-full="img/864de2a262bd.jpg" alt="Графический дизайн 21" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 22" style="--r:0.467;--i:11"><img src="img/b11eaeea2f00.webp" data-full="img/7dcc5165e336.jpg" alt="Графический дизайн 22" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 23" style="--r:1.779;--i:11"><img src="img/0f7b7f193a0a.webp" data-full="img/2de88335b0a7.jpg" alt="Графический дизайн 23" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 24" style="--r:0.800;--i:11"><img src="img/efce2aa61275.webp" data-full="img/0b63fd5ed4d0.jpg" alt="Графический дизайн 24" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 25" style="--r:0.800;--i:11"><img src="img/a2d6dd8fce5a.webp" data-full="img/3088bf9c2803.jpg" alt="Графический дизайн 25" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 26" style="--r:1.000;--i:11"><img src="img/761c603bba8c.webp" data-full="img/3ae2181dbeb7.jpg" alt="Графический дизайн 26" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 27" style="--r:1.000;--i:11"><img src="img/1d6263cab5d3.webp" data-full="img/2571f7c16767.jpg" alt="Графический дизайн 27" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 28" style="--r:1.000;--i:11"><img src="img/33f1f1a2e078.webp" data-full="img/a4b8673edba8.jpg" alt="Графический дизайн 28" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 29" style="--r:1.000;--i:11"><img src="img/5d86ac42e007.webp" data-full="img/9906eb1bedbb.jpg" alt="Графический дизайн 29" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 30" style="--r:1.000;--i:11"><img src="img/895dc2a29a9b.webp" data-full="img/12b68b19b8ba.jpg" alt="Графический дизайн 30" loading="lazy" decoding="sync"></div>
+        <div class="g-slide" role="button" tabindex="0" aria-label="Графический дизайн 31" style="--r:1.000;--i:11"><img src="img/eb4342e4bf79.webp" data-full="img/9362b5244abf.jpg" alt="Графический дизайн 31" loading="lazy" decoding="sync"></div></div>
       
         <button class="g-more" data-act="toggleAll('ggraf')" data-ru="Показать все работы (31)" data-en="Show all works (31)">Показать все работы (31)</button>
     </div>
@@ -1220,21 +1245,58 @@ class Component extends DCLogic {
     this.qa('.album-panel').forEach((p) => p.classList.remove('active'));
     this.qa('.album-btn').forEach((b) => b.classList.remove('active'));
     this.q('#' + id).classList.add('active');
+    const g = this.q('#' + id + ' .gallery');
+    if (g) this.fitGallery(g);
     btn.classList.add('active');
   }
 
+  // ряды собираются так, чтобы каждый занимал всю ширину: перебор разбиений, высота рядов ближе к target
+  rows(r, W, gap, target) {
+    const n = r.length, best = [0], from = [0];
+    for (let j = 1; j <= n; j++) {
+      best[j] = Infinity;
+      for (let i = j - 1, sum = 0; i >= 0; i--) {
+        sum += r[i];
+        const d = Math.log((W - gap * (j - i - 1)) / sum / target);
+        const c = best[i] + d * d;
+        if (c < best[j]) { best[j] = c; from[j] = i; }
+        if (d < -1.4) break;
+      }
+    }
+    const cut = [];
+    for (let j = n; j > 0; j = from[j]) cut.unshift([from[j], j]);
+    return { cost: best[n], cut: cut };
+  }
   fitGallery(g) {
+    const track = g.querySelector('.g-track');
     const more = g.querySelector('.g-more');
-    if (!more) return;
     const tiles = Array.from(g.querySelectorAll('.g-slide'));
+    const W = track.clientWidth;
+    if (!W || !tiles.length) return;
+    const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+    const target = W < 720 ? Math.max(150, W * 0.56) : W < 980 ? 250 : 310;
+    const r = tiles.map((t) => parseFloat(t.style.getPropertyValue('--r')) || 1);
+    // свёрнутый вид: 6–10 работ, граница там, где обе части складываются ровнее
+    let end = tiles.length, cuts = null;
+    if (more && tiles.length > 10) {
+      let low = Infinity;
+      for (let e = 6; e <= 10; e++) {
+        const A = this.rows(r.slice(0, e), W, gap, target), B = this.rows(r.slice(e), W, gap, target);
+        const c = A.cost + B.cost + Math.abs(e - 8) * 0.03;
+        if (c < low) { low = c; end = e; cuts = A.cut.concat(B.cut.map((x) => [x[0] + e, x[1] + e])); }
+      }
+    }
+    if (!cuts) cuts = this.rows(r, W, gap, target).cut;
+    cuts.forEach(([i, j]) => {
+      const sum = r.slice(i, j).reduce((s, x) => s + x, 0);
+      for (let k = i; k < j; k++) {
+        tiles[k].style.setProperty('--w', j - i === 1 ? '100%' : 'calc((100% - ' + (gap * (j - i - 1) + 0.1) + 'px) * ' + (r[k] / sum).toFixed(6) + ')');
+      }
+    });
     g.classList.add('fit');
-    tiles.forEach((t) => t.classList.remove('over'));
-    const wasOpen = g.classList.contains('open');
-    let end = 8;
-    while (end < tiles.length && tiles[end].offsetTop === tiles[end - 1].offsetTop) end++;
-    tiles.slice(end).forEach((t) => t.classList.add('over'));
+    tiles.forEach((t, k) => t.classList.toggle('over', k >= end));
     g.classList.toggle('cut', end < tiles.length);
-    more.style.display = end < tiles.length || wasOpen ? '' : 'none';
+    if (more) more.style.display = end < tiles.length ? '' : 'none';
   }
   label(el, ru, en) {
     el.setAttribute('data-ru', ru);
@@ -1344,7 +1406,7 @@ class Component extends DCLogic {
         const w = Math.round(en.contentRect.width);
         if (w && this.widths.get(en.target) !== w) { this.widths.set(en.target, w); requestAnimationFrame(() => this.fitGallery(en.target)); }
       }));
-      this.qa('.gallery').forEach((g) => this.ro.observe(g));
+      this.qa('.gallery').forEach((g) => { this.fitGallery(g); this.ro.observe(g); });
     }
   }
   componentWillUnmount() {
